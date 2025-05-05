@@ -10,3 +10,7 @@ Good luck!
 |  date | first place  | second place | third place  | 
 |---|---|---|---|
 |  07-04-2024 | [jacksonmluckey](https://github.com/jacksonmluckey)  | [nimathing2052](https://github.com/nimathing2052)  | [adityanarayan-rai](https://github.com/adityanarayan-rai) |
+|  04-05-2025 | [wulfsch](https://github.com/wulfsch)  | [nicolasreichardt](https://github.com/nicolasreichardt)  | [Sauravjha21](https://github.com/Sauravjha21) |
+
+
+
